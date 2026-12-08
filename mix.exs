@@ -14,7 +14,7 @@ defmodule RenovateMixGitDepRepro.MixProject do
     [
       {:renovate_mix_git_dep_lib,
        git: "git@github.com:ottramst/renovate-mix-git-dep-lib.git",
-       ref: "8a12f51ef9f16980c2002af76dc9bbd1a622f738",
+       ref: "e4259aba72bb1f862c64fc9ed91bb4ade028c8a9",
        depth: 1}
     ]
   end
