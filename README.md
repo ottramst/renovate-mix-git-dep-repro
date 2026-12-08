@@ -1,4 +1,4 @@
-# mix manager: Git dependencies with SSH URLs fail to update `mix.lock`
+# renovatebot/renovate#48734: mix Git dependencies with SSH URLs fail to update `mix.lock`
 
 First, read the [Renovate minimal reproduction instructions](https://github.com/renovatebot/renovate/blob/main/docs/development/minimal-reproductions.md).
 
@@ -39,4 +39,4 @@ The `mix` command doesn't get that rewrite, so `mix` tries SSH.
 
 ## Link to the Renovate issue or Discussion
 
-The fix PR will be linked here.
+Fix PR: https://github.com/renovatebot/renovate/pull/48734
